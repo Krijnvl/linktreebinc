@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>BINC International — Links</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ===============================================
+       BINC LINK PAGE — Soft Black / Off White edition
+       =============================================== */
+
+    :root{
+        --outer-bg:#646567;     /* zachte witte achtergrond */
+      --inner-bg:#15181c;      /* zachter zwart */
+      --button-bg:#1b1e23;     /* iets lichter paneel */
+      --text:#f4f5f6;          /* helder maar niet fel wit */
+      --muted:#b5bec9;         /* lichtgrijs voor subtiele tekst */
+      --accent:#c1b270;        /* goudaccent */
+      --radius-lg:18px;
+      --radius-md:12px;
+      --shadow:0 12px 32px rgba(0,0,0,.18);
+      --transition:240ms cubic-bezier(.22,1,.36,1);
+      --maxw:460px;
+    }
+
+    *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+    html,body{height:100%;margin:0;padding:0;}
+    body{
+      background:var(--outer-bg);
+      display:grid;
+      place-items:center;
+      font-family:'Poppins',sans-serif;
+      color:var(--text);
+      padding:24px;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--inner-bg);
+      border-radius:var(--radius-lg);
+      box-shadow:var(--shadow);
+      padding:28px 22px 22px;
+    }
+
+    header{
+      text-align:center;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:10px;
+      margin-bottom:24px;
+    }
+
+    .logo{
+      width:200px;
+      height:auto;
+    }
+
+    .tag{
+      font-size:13px;
+      color:var(--accent);
+      border:1px solid rgba(193,178,112,.4);
+      border-radius:999px;
+      padding:6px 14px;
+      background:rgba(193,178,112,.08);
+    }
+
+    .title{
+      font-size:24px;
+      font-weight:700;
+      margin:6px 0 0;
+    }
+
+    .subtitle{
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.45;
+      margin:4px 0 0;
+      max-width:34ch;
+    }
+
+    .links{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      margin-top:16px;
+    }
+
+    .link{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:16px 18px;
+      text-decoration:none;
+      color:var(--text);
+      background:var(--button-bg);
+      border-radius:var(--radius-md);
+      border:1px solid rgba(255,255,255,.04);
+      transition:background var(--transition), transform var(--transition);
+    }
+
+    .link:hover{
+      background:#20242a;
+      transform:translateY(-2px);
+    }
+
+    .link:active{transform:scale(.995);}
+
+    .link-title{
+      font-size:15px;
+      font-weight:600;
+      margin-bottom:2px;
+    }
+
+    .link-sub{
+      font-size:13px;
+      color:var(--muted);
+      line-height:1.3;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:24px;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    @media (min-width:480px){
+      .container{padding:36px 28px;}
+      .title{font-size:26px;}
+      .link{padding:18px 22px;}
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <img class="logo" src="https://raw.githubusercontent.com/Krijnvl/bincfulllogo/7d4dcb8e8a400bfd2feb8d3c2bff0225310cf17c/BINC%20LOGO%20FULL%20kopie.svg" alt="BINC logo">
+      <div class="tag">Boost your brand</div>
+      <h1 class="title">BINC International</h1>
+      <p class="subtitle">Van sales en marketing tot branding & logistiek — wij ontzorgen merken volledig.</p>
+    </header>
+
+    <nav class="links">
+      <a class="link" href="https://bincinternational.fillout.com/t/sD1zEjGLouus" target="_blank">
+        <span class="link-title">Werk samen met BINC</span>
+        <span class="link-sub">Aanmelden voor samenwerking / partnership</span>
+      </a>
+
+      <a class="link" href="https://bincinternational.fillout.com/t/oxKpDTaU75us" target="_blank">
+        <span class="link-title">Become a BINC</span>
+        <span class="link-sub">Solliciteer en sluit je aan bij BINC</span>
+      </a>
+
+      <a class="link" href="https://bincinternational.nl/" target="_blank">
+        <span class="link-title">BINC website</span>
+        <span class="link-sub">bincinternational.nl</span>
+      </a>
+    </nav>
+
+    <footer>© <span id="y">2025</span> BINC International • Boost your brand</footer>
+  </main>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
